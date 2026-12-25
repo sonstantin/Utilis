@@ -6,3 +6,4 @@ from .kgvggt import *
 from .periode import *
 from .inbetween import *
 from .len import *
+from .average import *
