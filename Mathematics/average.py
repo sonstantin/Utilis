@@ -6,7 +6,7 @@ def average(var:list):
             var = part / 2
         except Exception as e:
             print(e)
-            raise TypeError("Please consider using Intsegers or Floats as Arguments!")
+            raise TypeError("Please consider using Integers or Floats as Arguments!")
         Sum += part
     return sum / float(devider)
 def median(var:list):
